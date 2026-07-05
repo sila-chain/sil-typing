@@ -1,5 +1,5 @@
 """
-Type definitions for the Ethereum Virtual Machine (EVM).
+Type definitions for the Sila Virtual Machine (EVM).
 """
 
 from typing import (
@@ -52,8 +52,8 @@ of "0x".
 """
 ChecksumAddress = NewType("ChecksumAddress", HexAddress)
 """
-A type that contains a eth_typing.evm.HexAddress that is formatted according to
-`ERC55 <https://github.com/ethereum/EIPs/issues/55>`_. This is a 40 character hex
+A type that contains a sil_typing.evm.HexAddress that is formatted according to
+`ERC55 <https://github.com/sila-chain/SIPs/issues/55>`_. This is a 40 character hex
 string with a prefix of "0x" and mixed case letters.
 """
 AnyAddress = TypeVar("AnyAddress", Address, HexAddress, ChecksumAddress)

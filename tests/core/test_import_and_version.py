@@ -1,4 +1,4 @@
 def test_import_and_version():
-    import eth_typing
+    import sil_typing
 
-    assert isinstance(eth_typing.__version__, str)
+    assert isinstance(sil_typing.__version__, str)

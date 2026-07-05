@@ -6,7 +6,7 @@
 import pathlib
 import sys
 
-from eth_typing.exceptions import (
+from sil_typing.exceptions import (
     ValidationError,
 )
 

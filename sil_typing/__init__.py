@@ -86,4 +86,4 @@ __all__ = (
     "ChainId",
 )
 
-__version__ = __version("eth-typing")
+__version__ = __version("sil-typing")

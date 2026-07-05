@@ -1,21 +1,21 @@
-eth-typing
+sil-typing
 ==============================
 
-Common type annotations for ethereum python packages.
+Common type annotations for sila python packages.
 
 Installation
 ------------
 
 .. code-block:: bash
 
-    python -m pip install eth-typing
+    python -m pip install sil-typing
 
 
 .. toctree::
     :maxdepth: 1
     :caption: General
 
-    Usage<eth_typing>
+    Usage<sil_typing>
     release_notes
 
 .. toctree::

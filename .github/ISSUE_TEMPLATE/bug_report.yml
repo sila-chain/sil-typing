@@ -41,8 +41,8 @@ body:
   - type: input
     id: lib-version
     attributes:
-      label: eth-typing Version
-      description: Which version of eth-typing are you using?
+      label: sil-typing Version
+      description: Which version of sil-typing are you using?
       placeholder: x.x.x
     validations:
       required: false

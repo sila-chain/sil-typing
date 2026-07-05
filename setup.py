@@ -37,27 +37,27 @@ with open("./README.md") as readme:
 
 
 setup(
-    name="eth-typing",
+    name="sil-typing",
     # *IMPORTANT*: Don't manually change the version here.
     # See Contributing docs for the release process.
     version="6.0.0",
-    description="""eth-typing: Common type annotations for ethereum python packages""",
+    description="""sil-typing: Common type annotations for sila python packages""",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    author="The Ethereum Foundation",
-    author_email="snakecharmers@ethereum.org",
-    url="https://github.com/ethereum/eth-typing",
+    author="The Sila Foundation",
+    author_email="snakecharmers@sila.org",
+    url="https://github.com/sila-chain/sil-typing",
     include_package_data=True,
     install_requires=[
         "typing_extensions>=4.5.0",
     ],
     python_requires=">=3.10, <4",
     extras_require=extras_require,
-    py_modules=["eth_typing"],
+    py_modules=["sil_typing"],
     zip_safe=False,
-    keywords="ethereum",
+    keywords="sila",
     packages=find_packages(exclude=["scripts", "scripts.*", "tests", "tests.*"]),
-    package_data={"eth_typing": ["py.typed"]},
+    package_data={"sil_typing": ["py.typed"]},
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Intended Audience :: Developers",

@@ -106,8 +106,8 @@ ifndef bump
 endif
 
 check-git:
-	# require that upstream is configured for ethereum/eth-typing
-	@if ! git remote -v | grep "upstream[[:space:]]git@github.com:ethereum/eth-typing.git (push)\|upstream[[:space:]]https://github.com/ethereum/eth-typing (push)"; then \
-		echo "Error: You must have a remote named 'upstream' that points to 'eth-typing'"; \
+	# require that upstream is configured for sila-chain/sil-typing
+	@if ! git remote -v | grep "upstream[[:space:]]git@github.com:sila-chain/sil-typing.git (push)\|upstream[[:space:]]https://github.com/sila-chain/sil-typing (push)"; then \
+		echo "Error: You must have a remote named 'upstream' that points to 'sil-typing'"; \
 		exit 1; \
 	fi

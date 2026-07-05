@@ -1,6 +1,6 @@
-eth_typing
-eth-typing
-eth-typing
-eth-typing
-eth-typing
-Common type annotations for ethereum python packages
+sil_typing
+sil-typing
+sil-typing
+sil-typing
+sil-typing
+Common type annotations for sila python packages

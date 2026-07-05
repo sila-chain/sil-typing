@@ -1,4 +1,4 @@
-# eth-typing documentation build configuration file, created by
+# sil-typing documentation build configuration file, created by
 # sphinx-quickstart on Thu Oct 16 20:43:24 2014.
 #
 # This file is execfile()d with the current directory set to its
@@ -52,8 +52,8 @@ source_suffix = ".rst"
 master_doc = "index"
 
 # General information about the project.
-project = "eth-typing"
-copyright = "2018-2025, The Ethereum Foundation"
+project = "sil-typing"
+copyright = "2018-2025, The Sila Foundation"
 
 __version__ = setup_version
 # The version info for the project you're documenting, acts as replacement for
@@ -189,7 +189,7 @@ html_theme = "sphinx_rtd_theme"
 # html_file_suffix = None
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = "eth_typingdocs"
+htmlhelp_basename = "sil_typingdocs"
 
 
 # -- Options for LaTeX output ---------------------------------------------
@@ -211,9 +211,9 @@ latex_elements = {
 latex_documents = [
     (
         "index",
-        "eth_typing.tex",
-        "eth-typing Documentation",
-        "The Ethereum Foundation",
+        "sil_typing.tex",
+        "sil-typing Documentation",
+        "The Sila Foundation",
         "manual",
     ),
 ]
@@ -246,9 +246,9 @@ latex_documents = [
 man_pages = [
     (
         "index",
-        "eth_typing",
-        "eth-typing Documentation",
-        ["The Ethereum Foundation"],
+        "sil_typing",
+        "sil-typing Documentation",
+        ["The Sila Foundation"],
         1,
     )
 ]
@@ -265,11 +265,11 @@ man_pages = [
 texinfo_documents = [
     (
         "index",
-        "eth-typing",
-        "eth-typing Documentation",
-        "The Ethereum Foundation",
-        "eth-typing",
-        "Common type annotations for ethereum python packages",
+        "sil-typing",
+        "sil-typing Documentation",
+        "The Sila Foundation",
+        "sil-typing",
+        "Common type annotations for sila python packages",
         "Miscellaneous",
     ),
 ]

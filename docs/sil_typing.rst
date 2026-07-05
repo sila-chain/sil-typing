@@ -1,60 +1,60 @@
 Types
 =====
 
-The following types are available from the ``eth_typing`` module.
+The following types are available from the ``sil_typing`` module.
 
 i.e.
 
 .. code-block:: python
 
-    from eth_typing import TypeStr
+    from sil_typing import TypeStr
 
 Application Binary Interface
 ----------------------------
 
-.. automodule:: eth_typing.abi
+.. automodule:: sil_typing.abi
     :members:
     :undoc-members:
 
 BLS
 ---
 
-.. automodule:: eth_typing.bls
+.. automodule:: sil_typing.bls
     :members:
     :undoc-members:
 
 Discovery
 ---------
 
-.. automodule:: eth_typing.discovery
+.. automodule:: sil_typing.discovery
     :members:
     :undoc-members:
 
 Encoding
 --------
 
-.. automodule:: eth_typing.encoding
+.. automodule:: sil_typing.encoding
     :members:
     :undoc-members:
 
 Enums
 -----
 
-.. automodule:: eth_typing.enums
+.. automodule:: sil_typing.enums
     :members:
     :undoc-members:
 
 EVM
 ---
 
-.. automodule:: eth_typing.evm
+.. automodule:: sil_typing.evm
     :members:
     :undoc-members:
 
 Exceptions
 ----------
 
-.. automodule:: eth_typing.exceptions
+.. automodule:: sil_typing.exceptions
     :members:
     :undoc-members:
 
@@ -62,5 +62,5 @@ Exceptions
 Networks
 --------
 
-.. automodule:: eth_typing.networks
+.. automodule:: sil_typing.networks
     :members:

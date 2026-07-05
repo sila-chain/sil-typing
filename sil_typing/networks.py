@@ -1,5 +1,5 @@
 """
-Types for Ethereum network identifiers.
+Types for Sila network identifiers.
 """
 
 from enum import (
@@ -20,21 +20,21 @@ class ChainId(IntEnum):
 
     To learn more about chain ids, see `CAIP-2 <https://github.com/ChainAgnostic/CAIPs/blob/main/CAIPs/caip-2.md>`_ for details.
 
-    The list of chain ids is available from the `ethereum-lists/chains <https://github.com/ethereum-lists/chains>`_ repository.
+    The list of chain ids is available from the `sila-lists/chains <https://github.com/sila-chain-lists/chains>`_ repository.
 
-    For a complete list of supported enums, see `eth_typing/networks.py <https://github.com/ethereum/eth-typing/blob/f9cfaa35e2c1ac868ffe9256174aaac3b882c8d1/eth_typing/networks.py>`_.
+    For a complete list of supported enums, see `sil_typing/networks.py <https://github.com/sila-chain/sil-typing/blob/f9cfaa35e2c1ac868ffe9256174aaac3b882c8d1/sil_typing/networks.py>`_.
 
     .. doctest::
 
-        >>> from eth_typing import ChainId
+        >>> from sil_typing import ChainId
         >>> ChainId(1)
-        <ChainId.ETH: 1>
+        <ChainId.SIL: 1>
         >>> ChainId(10)
         <ChainId.OETH: 10>
     """  # noqa: E501
 
-    ETH = 1
-    """Ethereum Mainnet"""
+    SIL = 1
+    """SilaMainnet"""
     EXP = 2
     """Expanse"""
     ROP = 3
@@ -48,7 +48,7 @@ class ChainId(IntEnum):
     UBQ = 8
     TUBQ = 9
     OETH = 10
-    """OP Mainnet"""
+    """OP SilaMainnet"""
     META = 11
     KAL = 12
     DSTG = 13
@@ -96,7 +96,7 @@ class ChainId(IntEnum):
     ZYX = 55
     BNB = 56
     SYS = 57
-    ONTOLOGYMAINNET = 58
+    ONTOLOGYSILA_MAINNET = 58
     EOS_LEGACY = 59
     GO = 60
     ETC = 61
@@ -155,7 +155,7 @@ class ChainId(IntEnum):
     DEH = 113
     C2FLR = 114
     DEBANK_TESTNET = 115
-    DEBANK_MAINNET = 116
+    DEBANK_SILA_MAINNET = 116
     AUPTICK = 117
     ARCOLOGY = 118
     ENULS = 119
@@ -165,7 +165,7 @@ class ChainId(IntEnum):
     SPARK = 123
     DWU = 124
     OYCHAINTESTNET = 125
-    OYCHAINMAINNET = 126
+    OYCHAINSILA_MAINNET = 126
     FETH = 127
     HECO = 128
     INNOVATOR = 129
@@ -225,13 +225,13 @@ class ChainId(IntEnum):
     BTN = 210
     EDI = 211
     MAKALU = 212
-    B2HUB_MAINNET = 213
+    B2HUB_SILA_MAINNET = 213
     SHINARIUM = 214
     SIN2 = 217
     SO1_OLD = 218
     SEPSCAL = 220
     ASK = 222
-    B2_MAINNET = 223
+    B2_SILA_MAINNET = 223
     VRD_TESTNET = 224
     LA = 225
     TLA = 226
@@ -262,7 +262,7 @@ class ChainId(IntEnum):
     ZKTCRO = 282
     BOBA = 288
     ORDERLY = 291
-    HEDERA_MAINNET = 295
+    HEDERA_SILA_MAINNET = 295
     HEDERA_TESTNET = 296
     HEDERA_PREVIEWNET = 297
     HEDERA_LOCALNET = 298
@@ -270,7 +270,7 @@ class ChainId(IntEnum):
     BOBAOPERA = 301
     ZKCANDY_SEPOLIA = 302
     NCNT = 303
-    ZKSATS_MAINNET = 305
+    ZKSATS_SILA_MAINNET = 305
     LOVELY_TESTNET = 307
     FURTHEON = 308
     WYZ = 309
@@ -285,7 +285,7 @@ class ChainId(IntEnum):
     DFKTEST = 335
     SDN = 336
     TCRO = 338
-    THETA_MAINNET = 361
+    THETA_SILA_MAINNET = 361
     THETA_SAPPHIRE = 363
     THETA_AMBER = 364
     THETA_TESTNET = 365
@@ -318,10 +318,10 @@ class ChainId(IntEnum):
     RUPX = 499
     CAMINO = 500
     COLUMBUS = 501
-    SYNDICATE_CHAIN_MAINNET = 510
+    SYNDICATE_CHAIN_SILA_MAINNET = 510
     AAC = 512
     AACT = 513
-    GZ_MAINNET = 516
+    GZ_SILA_MAINNET = 516
     XT = 520
     FIRE = 529
     FXCORE = 530
@@ -350,7 +350,7 @@ class ChainId(IntEnum):
     SX_TESTNET = 647
     ACE = 648
     KALICHAIN = 653
-    KALICHAINMAINNET = 654
+    KALICHAINSILA_MAINNET = 654
     ULTRONSMARTCHAIN = 662
     PIXIE_CHAIN_TESTNET = 666
     LAOS = 667
@@ -370,7 +370,7 @@ class ChainId(IntEnum):
     TCANTO = 740
     VSCT = 741
     SPAY = 742
-    FLOW_MAINNET = 747
+    FLOW_SILA_MAINNET = 747
     QOM = 766
     OPC = 776
     CTH = 777
@@ -393,7 +393,7 @@ class ChainId(IntEnum):
     TARA = 841
     TARATEST = 842
     ZEETHDEV = 859
-    FSCMAINNET = 868
+    FSCSILA_MAINNET = 868
     BNKEN = 876
     DXT = 877
     AMBROS = 880
@@ -405,7 +405,7 @@ class ChainId(IntEnum):
     GAR_TEST_S3 = 903
     PF = 909
     DBONE = 910
-    TAPROOT_MAINNET = 911
+    TAPROOT_SILA_MAINNET = 911
     TFIRE = 917
     MODESEP = 919
     YDK = 927
@@ -445,7 +445,7 @@ class ChainId(IntEnum):
     CFX = 1030
     PRX = 1031
     BRONOS_TESTNET = 1038
-    BRONOS_MAINNET = 1039
+    BRONOS_SILA_MAINNET = 1039
     SHIMMEREVM_TESTNET_DEPRECATED = 1071
     SHIMMEREVM_TESTNET_DEPRECATED_1072 = 1072
     SHIMMEREVM_TESTNET = 1073
@@ -487,7 +487,7 @@ class ChainId(IntEnum):
     HYB = 1224
     XZO = 1229
     ULTRONTESTNET = 1230
-    UTRONMAINNET = 1231
+    UTRONSILA_MAINNET = 1231
     STEP = 1234
     ARC = 1243
     TARC = 1244
@@ -567,7 +567,7 @@ class ChainId(IntEnum):
     TRUBY = 1912
     UPBETH = 1918
     ONUS_TESTNET = 1945
-    DCHAIN_MAINNET = 1951
+    DCHAIN_SILA_MAINNET = 1951
     TSEL = 1953
     DEXILLA = 1954
     SEL = 1961
@@ -576,7 +576,7 @@ class ChainId(IntEnum):
     SCS = 1970
     ATLR = 1971
     REDE = 1972
-    ONUS_MAINNET = 1975
+    ONUS_SILA_MAINNET = 1975
     EUNTEST = 1984
     SATOSHIE = 1985
     SATOSHIE_TESTNET = 1986
@@ -589,7 +589,7 @@ class ChainId(IntEnum):
     MILKADA = 2001
     MILKALGO = 2002
     CLOUDWALK_TESTNET = 2008
-    CLOUDWALK_MAINNET = 2009
+    CLOUDWALK_SILA_MAINNET = 2009
     NETZ = 2016
     TEL = 2017
     PMINT_DEV = 2018
@@ -610,7 +610,7 @@ class ChainId(IntEnum):
     OTP = 2043
     SHRAPNEL = 2044
     STOS_TESTNET = 2047
-    STOS_MAINNET = 2048
+    STOS_SILA_MAINNET = 2048
     MOVO = 2049
     QKA = 2077
     AIR = 2088
@@ -652,7 +652,7 @@ class ChainId(IntEnum):
     NZT = 2370
     BOMBT = 2399
     TCGV = 2400
-    KARAK_MAINNET = 2410
+    KARAK_SILA_MAINNET = 2410
     XODEX = 2415
     KOL = 2425
     ZKEVM_TESTNET_CARDONA = 2442
@@ -669,7 +669,7 @@ class ChainId(IntEnum):
     EZCHAIN = 2612
     FUJI_EZCHAIN = 2613
     TWBT = 2625
-    APEXMAINNET = 2662
+    APEXSILA_MAINNET = 2662
     TMORPH = 2710
     K_LAOS = 2718
     TXR = 2730
@@ -705,7 +705,7 @@ class ChainId(IntEnum):
     SCAIT = 3434
     PRBTESTNET = 3500
     JFIN = 3501
-    PANDO_MAINNET = 3601
+    PANDO_SILA_MAINNET = 3601
     PANDO_TESTNET = 3602
     BTNX = 3636
     BTCM = 3637
@@ -721,7 +721,7 @@ class ChainId(IntEnum):
     ALV = 3797
     TTANGLE = 3799
     FIRECHAIN_ZKEVM_TESTNET = 3885
-    KALYMAINNET = 3888
+    KALYSILA_MAINNET = 3888
     KALYTESTNET = 3889
     DRAC = 3912
     DOST = 3939
@@ -735,7 +735,7 @@ class ChainId(IntEnum):
     X1_FASTNET = 4003
     GANTESTNET = 4048
     BOBAOPERATESTNET = 4051
-    NAHMII3MAINNET = 4061
+    NAHMII3SILA_MAINNET = 4061
     NAHMII3TESTNET = 4062
     MUSTER = 4078
     OASIS = 4090
@@ -746,7 +746,7 @@ class ChainId(IntEnum):
     TPBXT = 4141
     CROSSFI_TESTNET = 4157
     PHIV1 = 4181
-    MERLIN_MAINNET = 4200
+    MERLIN_SILA_MAINNET = 4200
     LUKSO_TESTNET = 4201
     LISKSEP = 4202
     NEXI = 4242
@@ -759,7 +759,7 @@ class ChainId(IntEnum):
     EMONEY = 4544
     VERY = 4613
     GOLD = 4653
-    IOTEX_MAINNET = 4689
+    IOTEX_SILA_MAINNET = 4689
     IOTEX_TESTNET = 4690
     TESTMEV = 4759
     TBXN = 4777
@@ -810,7 +810,7 @@ class ChainId(IntEnum):
     ONTOLOGYTESTNET = 5851
     RBD = 5869
     BOUNCEBIT_TESTNET = 6000
-    BOUNCEBIT_MAINNET = 6001
+    BOUNCEBIT_SILA_MAINNET = 6001
     TRESTEST = 6065
     TRESMAIN = 6066
     CASCADIA = 6102
@@ -831,7 +831,7 @@ class ChainId(IntEnum):
     STANDM = 6789
     TOMBCHAIN = 6969
     PSC = 6999
-    ZETACHAIN_MAINNET = 7000
+    ZETACHAIN_SILA_MAINNET = 7000
     ZETACHAIN_ATHENS = 7001
     BSTC = 7007
     ELLA = 7027
@@ -848,7 +848,7 @@ class ChainId(IntEnum):
     CYETH = 7560
     TADIL = 7575
     ADIL = 7576
-    TRN_MAINNET = 7668
+    TRN_SILA_MAINNET = 7668
     TRN_PORCINI = 7672
     CANTO = 7700
     TESTNETCANTO = 7701
@@ -859,7 +859,7 @@ class ChainId(IntEnum):
     OEX = 7798
     MAAL_TEST = 7860
     TSCAS = 7878
-    KINTOMAINNET = 7887
+    KINTOSILA_MAINNET = 7887
     ARD = 7895
     DTBX = 7923
     DOS = 7979
@@ -926,7 +926,7 @@ class ChainId(IntEnum):
     TRPG = 9527
     QETTEST = 9528
     TESTNEON = 9559
-    MAINNETDEV = 9700
+    SILA_MAINNETDEV = 9700
     BOBABNBTESTNET = 9728
     NETZT = 9768
     PN = 9779
@@ -938,7 +938,7 @@ class ChainId(IntEnum):
     LRS = 9898
     SPENT = 9911
     TMIND = 9977
-    COMBO_MAINNET = 9980
+    COMBO_SILA_MAINNET = 9980
     AGNG = 9990
     MIND = 9996
     ALT_TESTNET = 9997
@@ -1107,7 +1107,7 @@ class ChainId(IntEnum):
     EMERALD_TESTNET = 42261
     EMERALD = 42262
     GOLDX = 42355
-    ZKFAIR_MAINNET = 42766
+    ZKFAIR_SILA_MAINNET = 42766
     GST = 42801
     KETH = 42888
     AVAETH = 43110
@@ -1134,7 +1134,7 @@ class ChainId(IntEnum):
     TGTON = 50021
     LUMOZ_TESTNET = 51178
     SRDXM = 51712
-    ETN_MAINNET = 52014
+    ETN_SILA_MAINNET = 52014
     DOID = 53277
     DODOCHAIN = 53457
     DFK = 53935
@@ -1184,7 +1184,7 @@ class ChainId(IntEnum):
     GUAPX = 71111
     CKB = 71393
     GW_TESTNET_V1 = 71401
-    GW_MAINNET_V1 = 71402
+    GW_SILA_MAINNET_V1 = 71402
     CAGA = 72778
     GROKCHAIN = 72992
     ICBT = 73114
@@ -1217,7 +1217,7 @@ class ChainId(IntEnum):
     MIZANATEST = 81361
     MIZANAMIX = 81362
     MIZANAPRIV = 81363
-    BLASTMAINNET = 81457
+    BLASTSILA_MAINNET = 81457
     QNET = 81720
     TSLN = 82459
     ZEDX = 83872
@@ -1283,7 +1283,7 @@ class ChainId(IntEnum):
     MAG = 141319
     ICPLAZA = 142857
     PLAYFI = 161212
-    TKO_MAINNET = 167000
+    TKO_SILA_MAINNET = 167000
     TAIKO_A2 = 167004
     TAIKO_L2 = 167005
     TAIKO_L3 = 167006
@@ -1324,7 +1324,7 @@ class ChainId(IntEnum):
     ATS = 246529
     ATSTAU = 246785
     SAAKURU_TESTNET = 247253
-    CMP_MAINNET = 256256
+    CMP_SILA_MAINNET = 256256
     GZ_TESTNET = 266256
     EGONT = 271271
     SOCHAIN = 281121
@@ -1342,7 +1342,7 @@ class ChainId(IntEnum):
     SPARTA = 333888
     OLYMPUS = 333999
     UPCHAIN_TESTNET = 336655
-    UPCHAIN_MAINNET = 336666
+    UPCHAIN_SILA_MAINNET = 336666
     BITFINITY = 355113
     DS2 = 363636
     HAP_TESTNET = 373737
@@ -1383,7 +1383,7 @@ class ChainId(IntEnum):
     HELA_TESTNET = 666888
     WONCHAIN = 686868
     GALADRIEL_DEVNET = 696969
-    TILTYARDMAINNET = 710420
+    TILTYARDSILA_MAINNET = 710420
     SEI_DEVNET = 713715
     HEMI_SEP = 743111
     BRNKCTEST = 751230
@@ -1421,7 +1421,7 @@ class ChainId(IntEnum):
     ALBERIO = 1612127
     TDD = 1731313
     DBK = 2021398
-    PLIAN_MAINNET = 2099156
+    PLIAN_SILA_MAINNET = 2099156
     PLATONDEV = 2203181
     PLATONDEV2 = 2206132
     DPU = 2611555
@@ -1438,14 +1438,14 @@ class ChainId(IntEnum):
     IMVERSED = 5555555
     IMVERSED_TESTNET = 5555558
     AZKYT = 6038361
-    SAFEMAINNET = 6666665
+    SAFESILA_MAINNET = 6666665
     SAFETESTNET = 6666666
     SAAKURU = 7225878
     VSL = 7355310
     TQOM = 7668378
     MUSIC = 7762959
     ZORA = 7777777
-    PLIAN_MAINNET_L2 = 8007736
+    PLIAN_SILA_MAINNET_L2 = 8007736
     HOKUM = 8080808
     HAP = 8794598
     QUARIX_TESTNET = 8888881
@@ -1457,7 +1457,7 @@ class ChainId(IntEnum):
     SEP = 11155111
     OPSEP = 11155420
     TPEP = 13371337
-    ANDUSCHAIN_MAINNET = 14288640
+    ANDUSCHAIN_SILA_MAINNET = 14288640
     PLIAN_TESTNET = 16658437
     TLAMBDA = 17000920
     ILT = 18289463
@@ -1497,7 +1497,7 @@ class ChainId(IntEnum):
     GTH = 192837465
     KANAZAWA = 222000222
     NEONEVM_DEVNET = 245022926
-    NEONEVM_MAINNET = 245022934
+    NEONEVM_SILA_MAINNET = 245022934
     NEONEVM_TESTNET = 245022940
     RAZOR = 278611351
     ONELEDGER = 311752642
@@ -1516,19 +1516,19 @@ class ChainId(IntEnum):
     TITAN_TESTNET = 1020352220
     IPOS = 1122334455
     CYB = 1146703430
-    HUMAN_MAINNET = 1273227453
+    HUMAN_SILA_MAINNET = 1273227453
     AURORA = 1313161554
     AURORA_TESTNET = 1313161555
     AURORA_BETANET = 1313161556
     POWERGOLD = 1313161560
-    TITAN_MAINNET = 1350216234
+    TITAN_SILA_MAINNET = 1350216234
     CHAOS_TENET = 1351057110
-    RARI_MAINNET = 1380012617
+    RARI_SILA_MAINNET = 1380012617
     RPTR = 1380996178
     EUROPA_TESTNET = 1444673419
-    NEBULA_MAINNET = 1482601649
+    NEBULA_SILA_MAINNET = 1482601649
     DEPRECATED_TITAN_TESTNET = 1517929550
-    CALYPSO_MAINNET = 1564830818
+    CALYPSO_SILA_MAINNET = 1564830818
     HMY_S0 = 1666600000
     HMY_S1 = 1666600001
     HMY_S2 = 1666600002
@@ -1546,7 +1546,7 @@ class ChainId(IntEnum):
     FRANKENSTEIN = 4216137055
     TPALM = 11297108099
     PALM = 11297108109
-    GS_ETH = 28872323069
+    GS_SIL = 28872323069
     XAITESTNET = 37714555429
     ARB_BLUEBERRY = 88153591557
     KKRT_SEPOLIA_DEPRECATED = 107107114116

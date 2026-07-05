@@ -16,7 +16,7 @@ from typing_extensions import (
     NotRequired,
 )
 
-from eth_typing.encoding import (
+from sil_typing.encoding import (
     HexStr,
 )
 

@@ -1,5 +1,5 @@
 """
-Fork names for Ethereum network upgrades.
+Fork names for Sila network upgrades.
 """
 
 
@@ -9,15 +9,15 @@ class ForkName:
 
     .. doctest::
 
-        >>> from eth_typing import ForkName
+        >>> from sil_typing import ForkName
         >>> ForkName.Frontier
         'Frontier'
     """
 
     Frontier = "Frontier"
     Homestead = "Homestead"
-    EIP150 = "EIP150"
-    EIP158 = "EIP158"
+    SIP150 = "SIP150"
+    SIP158 = "SIP158"
     Byzantium = "Byzantium"
     Constantinople = "Constantinople"
     Metropolis = "Metropolis"
